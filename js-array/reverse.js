@@ -1,3 +1,50 @@
+
+const nestedArray = [9, 8, 7, 6, [25], 4, 3, [22, 1, [22]], 7, 66, [9, 66]];
+const flatArray = [];
+for (const item of nestedArray) {
+    if (Array.isArray(item)) {
+        for (const value of item) {
+            if (Array.isArray(value)) {
+                for (const val of value) {
+                    flatArray.push(val);
+                }
+            } else {
+                flatArray.push(value);
+            }
+        }
+    } else {
+        flatArray.push(item);
+    }
+}
+
+console.log(flatArray);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 const numbers = [87, 54, 12, 63, 41, 7, 51];
 
 numbers.reverse()
